@@ -1,5 +1,4 @@
-## 🌐 Besuch meine anderen Projekte:  
-[jingli.work](https://jingli.work)  
+##  🌐 Besuch meine [anderen Projekte](https://jingli.work)  
 
 ---
 
